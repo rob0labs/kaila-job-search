@@ -1,0 +1,367 @@
+{
+  "meta": {
+    "lastScan": "2026-12-14",
+    "scanDate": "2026-12-14",
+    "totalScraped": 582,
+    "rawListings": 560,
+    "scoredListings": 48,
+    "passedVerification": 13,
+    "deadLinks": 8,
+    "gradeA": 0,
+    "gradeB": 10,
+    "gradeC": 3,
+    "sourcesCount": 3,
+    "scrapersRun": 2,
+    "estCostUSD": "~$0.60 (estimate)",
+    "notes": "Seventh scan. No A grade this week: the best fits all carry one real gap. In Copenhagen, Carlsberg's 10 month digital communications cover is the closest match to your VELUX work (deadline 20 December), plus a videographer role at Openhagen and a video lead at CHANGE. In Vancouver, UBC's Quantum Matter Institute needs a communications manager and CBC has a permanent associate producer job. Elsewhere in Canada there are university roles in Toronto and London, Ontario, and a French-language college role in Montreal. ABC in Sydney and Halter in Auckland are strong video roles but need work rights. Many finds were cut for fast-paced wording, Danish requirements, 37.5 or 38 hour weeks or low pay. Eight older roles have closed and were taken off. No new paid yoga roles with housing."
+  },
+  "health": [
+    {
+      "source": "LinkedIn",
+      "actor": "curious_coder/linkedin-jobs-scraper",
+      "queries": 16,
+      "status": "ok",
+      "items": 397,
+      "notes": "Denmark with experience filter (6 queries), Vancouver (3), Canada incl. French terms (3), Australia (2), New Zealand (2), past week. Every new pick and all 44 older LinkedIn cards were checked live on LinkedIn's public job pages in Chrome; 8 older roles have closed."
+    },
+    {
+      "source": "Jobindex",
+      "actor": "blackfalcondata/jobindex-scraper",
+      "queries": 6,
+      "status": "ok",
+      "items": 163,
+      "notes": "All 6 queries ran (communication, content creator, video, PR, events, NGO) for Greater Copenhagen. Mostly Danish-language, student, internship or pharma ads. &Tradition's new PR and Communications Coordinator was cut for fast-paced wording; English roles from Milestone and BLAST were screened via LinkedIn."
+    },
+    {
+      "source": "BookRetreats",
+      "actor": "Chrome",
+      "queries": 2,
+      "status": "ok",
+      "items": 22,
+      "notes": "Yoga teacher and live-in yoga pages checked. New paid listings (Kima Surf Bali, Grun Resorts Bali) do not state accommodation, so none were added. Surf Maroc, Sandycamps, Star Surf Camps and Savista are still listed."
+    },
+    {
+      "source": "SEEK AU/NZ, Indeed Canada",
+      "actor": "not run",
+      "queries": 0,
+      "status": "failed",
+      "items": 0,
+      "notes": "Skipped: detail pages sit behind Cloudflare and cannot be verified; LinkedIn covered AU, NZ and Canada."
+    },
+    {
+      "source": "Dream company career pages",
+      "actor": "Chrome and WebFetch",
+      "queries": 10,
+      "status": "partial",
+      "items": 5,
+      "notes": "Telefilm, NFB, Creative BC, Canada Media Fund and IMS checked: no fitting roles. European Audiovisual Observatory, Will & Agency, Is it a Bird, PUBLIKUM and Arup not checked (pages did not load or URLs unknown)."
+    }
+  ],
+  "dream": [
+    {
+      "name": "Telefilm Canada",
+      "hit": false,
+      "roles": "Business Analyst (CMF programs, 18 month term) and Functional Analyst: finance and IT roles, not a fit"
+    },
+    {
+      "name": "National Film Board of Canada",
+      "hit": false,
+      "roles": "No postings on jobs.nfb.ca"
+    },
+    {
+      "name": "Creative BC",
+      "hit": false,
+      "roles": "No open positions"
+    },
+    {
+      "name": "Canada Media Fund",
+      "hit": false,
+      "roles": "No positions available"
+    },
+    {
+      "name": "International Media Support",
+      "hit": false,
+      "roles": "No current vacancies"
+    },
+    {
+      "name": "European Audiovisual Observatory",
+      "hit": false,
+      "roles": "Not checked this week (career page did not load)"
+    },
+    {
+      "name": "Will & Agency",
+      "hit": false,
+      "roles": "Not checked this week (career page not found)"
+    },
+    {
+      "name": "Is it a Bird",
+      "hit": false,
+      "roles": "Not checked this week (career page did not load)"
+    },
+    {
+      "name": "PUBLIKUM",
+      "hit": false,
+      "roles": "Not checked this week (career page not found)"
+    },
+    {
+      "name": "Arup",
+      "hit": false,
+      "roles": "Not checked this week"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "carlsberg-digital-communications-specialist-maternity",
+      "grade": "B",
+      "title": "Digital Communications Specialist (Maternity Cover)",
+      "company": "Carlsberg Group",
+      "location": "Copenhagen, Denmark",
+      "country": "DK",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499150423/",
+      "salary": null,
+      "workModel": "Not stated in the ad",
+      "notes": "A 10 month maternity cover (February to November 2027) in Carlsberg's Group Corporate Affairs team, shaping how the group tells its corporate stories on digital channels. It is close to your VELUX work: global external communications, copywriting and digital presence, in English. The gap is the fixed term, and pay and hours are not stated. Deadline 20 December 2026 and they interview on a rolling basis, so apply this week. About 116 applicants.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "ubc-qmi-communications-manager",
+      "grade": "B",
+      "title": "Communications Manager, Quantum Matter Institute",
+      "company": "The University of British Columbia",
+      "location": "Vancouver, BC",
+      "country": "CA",
+      "track": "research",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4501300559/",
+      "salary": "CAD 7,158 to 10,292 per month (about CAD 86k to 124k a year)",
+      "workModel": "Not stated in the ad",
+      "notes": "You would run communications for UBC's Quantum Matter Institute in the Faculty of Science: telling research stories, media, and managing contributing writers. It suits your storytelling and research background and pays well above your minimum, in Vancouver. The gaps: it is a manager title (a seniority stretch) and a term role running to March 2030. UBC staff roles are usually 35 hours a week (inferred, check the ad). About 62 applicants.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "abc-classic-jazz-social-media-producer",
+      "grade": "B",
+      "title": "Social Media Producer, ABC Classic and ABC Jazz",
+      "company": "Australian Broadcasting Corporation (ABC)",
+      "location": "Sydney (Ultimo), Australia",
+      "country": "AU",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4500664334/",
+      "salary": "AUD 94k to 101k base plus 15.4% super",
+      "workModel": "Not stated in the ad",
+      "notes": "An ongoing, full-time role making video and social content that brings ABC Classic and ABC Jazz to new audiences, then using data to see what works. It is a direct match for your video filming, editing and social skills, in public media. The gap is location: you would need Australian work rights. About 48 applicants.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "halter-video-content-specialist",
+      "grade": "B",
+      "title": "Video Content Specialist, Customer Enablement",
+      "company": "Halter",
+      "location": "Auckland, New Zealand",
+      "country": "NZ",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499490980/",
+      "salary": null,
+      "workModel": "Full time, permanent; on-site in New Zealand with farm visits for filming",
+      "notes": "Halter is a New Zealand agritech startup (smart collars for cattle, with a sustainability angle). You would plan, script, film and edit videos that help farmers use the product, including filming on farms. It fits your filmmaking and startup interest. The gaps: it is product education rather than storytelling, pay is not stated, and you would need New Zealand work rights. About 30 applicants.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "openhagen-videographer",
+      "grade": "B",
+      "title": "Experienced Videographer",
+      "company": "Openhagen",
+      "location": "Copenhagen, Denmark",
+      "country": "DK",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4501925852/",
+      "salary": "DKK 32,000 to 38,000 per month full time (37 hours)",
+      "workModel": "In-house or from home",
+      "notes": "A small Copenhagen company hiring a videographer to plan, shoot and edit video and develop concepts for campaigns and social media, at 37 hours a week, which meets your limit. The gap is pay: the range starts below your DKK 35k minimum, so you would need to land in the upper half. The company profile on LinkedIn is listed under music (what they do is inferred, check before applying). Apply with your showreel. About 26 applicants.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "change-lingerie-video-production-lead",
+      "grade": "B",
+      "title": "Video and Production Lead",
+      "company": "CHANGE Lingerie",
+      "location": "Farum, Denmark",
+      "country": "DK",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499445845/",
+      "salary": null,
+      "workModel": "Not stated in the ad",
+      "notes": "You would lead video content and coordinate photo and video productions for a Danish lingerie brand, reporting to the Art Director, starting February or March 2027. Video is the main focus, which fits your filming and editing strength. The gaps: it is commercial fashion rather than purpose driven, Farum is a commute from Copenhagen, and pay and hours are not stated. About 104 applicants.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "western-university-marketing-communications-coordinator",
+      "grade": "B",
+      "title": "Marketing and Communications Coordinator",
+      "company": "Western University",
+      "location": "London, Ontario, Canada",
+      "country": "CA",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4500050505/",
+      "salary": "CAD 67,680 to 96,590 a year",
+      "workModel": "Fully on-site, 35 hours a week",
+      "notes": "A university communications role at 35 hours a week with pay clearly above your minimum. It fits your mix of copywriting and content. The gaps: it is in London, Ontario rather than Vancouver and fully on-site. About 107 applicants.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "bois-de-boulogne-conseiller-communication",
+      "grade": "B",
+      "title": "Conseiller ou conseillere en communication",
+      "company": "College de Bois-de-Boulogne",
+      "location": "Montreal, Quebec, Canada",
+      "country": "CA",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4501538896/",
+      "salary": null,
+      "workModel": "Not stated in the ad",
+      "notes": "A communications advisor role at a Montreal college: building internal and external communication strategy during a campus expansion and supporting the brand and student recruitment. The ad is in French, which your fluent French covers, and the public sector setting matches your Canada wish list. The gaps: Montreal rather than Vancouver, and pay and hours are not stated in the part we could read. About 27 applicants.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "uoft-facilities-communications-officer",
+      "grade": "B",
+      "title": "Communications Officer, Facilities and Services",
+      "company": "University of Toronto",
+      "location": "Toronto, Ontario, Canada",
+      "country": "CA",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4501265524/",
+      "salary": "CAD 89,794 rising to 114,832 a year",
+      "workModel": "Full time, continuing",
+      "notes": "A continuing communications role for the University of Toronto's Facilities and Services group, with strong pay. It uses your writing and stakeholder communication. The gaps: Toronto rather than Vancouver, and the subject (campus buildings and operations) is less creative. Closing date 6 January 2027. Under 25 applicants so far.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "cbc-associate-producer-early-morning-vancouver",
+      "grade": "B",
+      "title": "Associate Producer, Current Affairs, Early Morning",
+      "company": "CBC/Radio-Canada",
+      "location": "Vancouver, BC",
+      "country": "CA",
+      "track": "film",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4499623910/",
+      "salary": null,
+      "workModel": "On-site, full time, permanent",
+      "notes": "A permanent associate producer job on CBC Vancouver's early morning current affairs show, producing audio and video stories. It uses your production and interviewing skills in public media, in Vancouver. The gaps: it is daily news with early shifts, and pay is not stated. Under 25 applicants so far.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "milestone-content-designer",
+      "grade": "C",
+      "title": "Content Designer, video management software",
+      "company": "Milestone Systems",
+      "location": "Brondby, Denmark",
+      "country": "DK",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4501514444/",
+      "salary": null,
+      "workModel": "Hybrid",
+      "notes": "A content design role writing the in-product text and help content for video security software. English is the working language and Danish is not required. It is a side option: it uses your writing, but it is UX writing in a technical product rather than storytelling. Under 25 applicants so far.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "waikato-digital-channels-advisor",
+      "grade": "C",
+      "title": "Digital Channels Advisor",
+      "company": "Waikato Regional Council",
+      "location": "Hamilton, New Zealand",
+      "country": "NZ",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4500634056/",
+      "salary": "NZD 76,934 to 85,985 a year",
+      "workModel": "Not stated in the ad",
+      "notes": "A regional council role creating and publishing content on the council's website and digital channels and advising staff. Public sector and environmental remit, with pay close to your NZD equivalent. It is a side option because it leans towards website admin, and you would need New Zealand work rights. Under 25 applicants so far.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "austroads-communications-officer-webinars",
+      "grade": "C",
+      "title": "Communications Officer, Webinars",
+      "company": "Austroads",
+      "location": "Sydney, Australia",
+      "country": "AU",
+      "track": "comms",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4501914079/",
+      "salary": null,
+      "workModel": "Hybrid and flexible working",
+      "notes": "A communications officer at the body for Australian and New Zealand road agencies, coordinating webinars and online information sessions and writing for several channels. It is a side option: steady comms work but a dry subject, and you would need Australian work rights. About 42 applicants.",
+      "scanDate": "2026-12-14",
+      "dreamCompany": false,
+      "verified": true
+    },
+    {
+      "id": "broadsheet-video-producer",
+      "removed": true
+    },
+    {
+      "id": "dtu-nanolab-outreach-coordinator",
+      "removed": true
+    },
+    {
+      "id": "dillon-senior-corporate-communications-specialist",
+      "removed": true
+    },
+    {
+      "id": "mila-conseiller-medias-sociaux-video",
+      "removed": true
+    },
+    {
+      "id": "burnet-multimedia-design-lead",
+      "removed": true
+    },
+    {
+      "id": "leighton-art-centre-events-exhibitions-manager",
+      "removed": true
+    },
+    {
+      "id": "envirocompetences-conseiller-communications-projets",
+      "removed": true
+    },
+    {
+      "id": "unops-communications-specialist-p3m",
+      "removed": true
+    }
+  ]
+}
